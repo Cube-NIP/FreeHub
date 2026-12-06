@@ -1,0 +1,92 @@
+# NOTE: 自动检测文本文件并执行 LF 规范化。
+* text=auto
+
+*.rs       text diff=rust eol=lf
+*.toml     text diff=toml eol=lf
+Cargo.lock text eol=lf
+
+# NOTE: 文档。
+*.bibtex   text diff=bibtex
+*.doc      diff=astextplain
+*.DOC      diff=astextplain
+*.docx     diff=astextplain
+*.DOCX     diff=astextplain
+*.dot      diff=astextplain
+*.DOT      diff=astextplain
+*.pdf      diff=astextplain
+*.PDF      diff=astextplain
+*.rtf      diff=astextplain
+*.RTF      diff=astextplain
+*.md       text diff=markdown eol=lf
+*.mdx      text diff=markdown eol=lf
+*.tex      text diff=tex
+*.adoc     text
+*.textile  text
+*.mustache text
+*.csv      text eol=crlf
+*.tab      text
+*.tsv      text
+*.txt      text eol=lf
+*.sql      text
+*.epub     diff=astextplain
+
+# NOTE: 图形。
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.tif  binary
+*.tiff binary
+*.ico  binary
+# NOTE: 默认将 SVG 按文本处理。
+*.svg  text
+# NOTE: 如果希望将其按二进制处理，请改用下面这一行。
+# *.svg  binary
+*.eps  binary
+
+# NOTE: 脚本。
+*.bash text eol=lf
+*.fish text eol=lf
+*.ksh  text eol=lf
+*.sh   text eol=lf
+*.zsh  text eol=lf
+# NOTE: 这些是明确的 Windows 文件，应使用 CRLF 行尾。
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# NOTE: 序列化。
+*.json text eol=lf
+*.toml text eol=lf
+*.xml  text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+
+# NOTE: 归档文件。
+*.7z    binary
+*.bz    binary
+*.bz2   binary
+*.bzip2 binary
+*.gz    binary
+*.lz    binary
+*.lzma  binary
+*.rar   binary
+*.tar   binary
+*.taz   binary
+*.tbz   binary
+*.tbz2  binary
+*.tgz   binary
+*.tlz   binary
+*.txz   binary
+*.xz    binary
+*.Z     binary
+*.zip   binary
+*.zst   binary
+
+# NOTE: 应保留行尾的文本文件。
+*.patch    -text
+
+# NOTE: 从导出中排除文件。
+.gitattributes export-ignore
+.gitignore     export-ignore
+.gitkeep       export-ignore
